@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style03.css">
+</head>
+<body>
+    <section class="sec">
+        <header>
+            <a href="#"><img width="100px" src="./img/logo.png" class="logo"></a>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Nosotros</a></li>
+                <li><a href="#">Contenido</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Productos</a></li>
+            </ul>
+        </header>
+
+        <div class="content">
+            <div class="textBox">
+                <h2>Bienvenidos</h2>
+                <p>
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quid cumque maxime
+                    quibusdam iure, perferendis saepe recusandae voluptatum. Eligendi quos veritatis,
+                    quam tempore nemo adipisci, reprehenderit explicabo. Ullam, perferendis ex.
+                </p>
+            </div>
+            <div class="imgBox">
+                <img src="./img/1715_1_1000.png" class="pepsi">
+            </div>
+        </div>
+
+        <ul class="thumb">
+            <li>
+                <img 
+                    src="./img/pepsi-coke-light-can-of-coke-330-ml.png" 
+                    onclick="imgSlider('./img/pepsi-coke-light-can-of-coke-330-ml.png'); changeBgColor('#006cbe')"
+                />
+            </li>
+            <li>
+                <img 
+                    src="./img/1715_1_1000.png" 
+                    onclick="imgSlider('./img/1715_1_1000.png'); changeBgColor('#ed4c2c')"
+                />
+            </li>
+            <li>
+                <img 
+                    src="./img/logo-pepsi-icon-PNG.png" 
+                    onclick="imgSlider('./img/logo-pepsi-icon-PNG.png'); changeBgColor('#1e1e1e')"
+                />
+            </li>
+        </ul>
+
+        <ul class="sci">
+            <li><a href="#"><img src="imagenes/facebook.png" alt=""></a></li>
+            <li><a href="#"><img src="imagenes/twitter.png" alt=""></a></li>
+            <li><a href="#"><img src="imagenes/instagram.png" alt=""></a></li>
+        </ul>
+    </section>
+
+    <script type="text/javascript">
+        function imgSlider(anything){
+            document.querySelector('.pepsi').src = anything;
+        }
+
+        function changeBgColor(color){
+            const sec = document.querySelector('.sec');
+            sec.style.background = color;
+        }
+    </script>
+</body>
+</html>
